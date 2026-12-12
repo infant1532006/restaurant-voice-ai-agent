@@ -1,0 +1,23 @@
+# Data and notebook
+pandas
+ipykernel
+
+# Backend
+fastapi==0.141.1
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+
+# MySQL
+sqlalchemy
+pymysql
+cryptography
+
+# Voice and AI
+livekit-agents[google]==1.5.17
+livekit-api
+google-genai
+
+# Testing
+pytest
+httpx
