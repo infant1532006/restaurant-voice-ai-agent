@@ -306,7 +306,3 @@ Another copy of the server is running. Close it with `Ctrl+C`, or start this one
 - Keep test sessions short, and press `Ctrl+C` when you are done so nothing keeps running.
 
 ---
-
-## License
-
-Add your license here (for example MIT) before sharing the project publicly.
